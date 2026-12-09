@@ -1,0 +1,43 @@
+{
+  "max_age_days": 7,
+  "max_items_per_feed": 25,
+  "categories": [
+    {
+      "id": "local",
+      "name": "Langres & Haute-Marne",
+      "icon": "📍",
+      "feeds": [
+        {"name": "Google Actus · Langres", "url": "https://news.google.com/rss/search?q=Langres&hl=fr&gl=FR&ceid=FR:fr"},
+        {"name": "Journal de la Haute-Marne", "url": "https://www.jhm.fr/feed"},
+        {"name": "France 3 Haute-Marne", "url": "https://france3-regions.franceinfo.fr/grand-est/haute-marne/rss"},
+        {"name": "ici Champagne-Ardenne", "url": "https://www.francebleu.fr/rss/champagne-ardenne/a-la-une.xml"},
+        {"name": "Google Actus · Haute-Marne", "url": "https://news.google.com/rss/search?q=%22Haute-Marne%22&hl=fr&gl=FR&ceid=FR:fr"}
+      ]
+    },
+    {
+      "id": "cinema",
+      "name": "Cinéma",
+      "icon": "🎬",
+      "feeds": [
+        {"name": "AlloCiné", "url": "https://www.allocine.fr/rss/news-cine.xml"},
+        {"name": "Écran Large", "url": "https://www.ecranlarge.com/rss"},
+        {"name": "Le Bleu du Miroir", "url": "https://www.lebleudumiroir.fr/feed/"},
+        {"name": "Cinésérie", "url": "https://www.cineserie.com/feed/"},
+        {"name": "IndieWire (EN)", "url": "https://www.indiewire.com/feed/"}
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "YouTube & création de contenu",
+      "icon": "▶️",
+      "feeds": [
+        {"name": "Blog officiel YouTube", "url": "https://blog.youtube/rss/"},
+        {"name": "Blog du Modérateur", "url": "https://www.blogdumoderateur.com/feed/"},
+        {"name": "Google Actus · YouTube créateurs", "url": "https://news.google.com/rss/search?q=YouTube+cr%C3%A9ateurs&hl=fr&gl=FR&ceid=FR:fr"},
+        {"name": "Tubefilter (EN)", "url": "https://www.tubefilter.com/feed/"},
+        {"name": "The Verge · Creators (EN)", "url": "https://www.theverge.com/rss/creators/index.xml"},
+        {"name": "Social Media Today (EN)", "url": "https://www.socialmediatoday.com/feeds/news/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Ma veille",
+  "short_name": "Veille",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f2",
+  "theme_color": "#b4441c",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
