@@ -100,7 +100,8 @@ def main():
             seen.add(key)
             kept += 1
             title = clean(it["title"], 300)
-            summary = "" if it["summary"][:40] == title[:40] else it["summary"]
+            norm = lambda s: re.sub(r"\W+", "", s.lower())[:40]
+            summary = "" if norm(it["summary"]) == norm(title) else it["summary"]
             out[cat["id"]].append({
                 "t": title, "l": it["link"].strip(), "s": summary, "img": it["image"],
                 "d": it["date"].isoformat() if it["date"] else None, "src": feed["name"],
