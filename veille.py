@@ -1,7 +1,7 @@
 """Agrégateur RSS perso : lit feeds.json, récupère les flux, génère veille.html (+ feeds.opml).
 Aucune dépendance : Python 3 standard uniquement.  Usage :  py veille.py  [--open]
 """
-import html, json, re, sys, webbrowser, urllib.request
+import html, json, random, re, sys, time, webbrowser, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -47,10 +47,20 @@ def find_image(el, raw_desc):
     return m.group(1) if m else None
 
 
+def download(url, tries=3):
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            return urllib.request.urlopen(req, timeout=20).read()
+        except urllib.error.HTTPError as e:  # 429 / 5xx : on réessaie un peu plus tard
+            if attempt == tries - 1 or (e.code != 429 and e.code < 500):
+                raise
+            time.sleep(4 * (attempt + 1) + random.random() * 3)
+
+
 def fetch(feed):
     try:
-        req = urllib.request.Request(feed["url"], headers={"User-Agent": UA})
-        root = ET.fromstring(urllib.request.urlopen(req, timeout=20).read())
+        root = ET.fromstring(download(feed["url"]))
     except Exception as e:  # flux en panne : on continue sans lui
         return feed, [], f"{type(e).__name__}: {e}"
     items = []

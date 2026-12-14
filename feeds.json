@@ -38,6 +38,37 @@
         {"name": "The Verge · Creators (EN)", "url": "https://www.theverge.com/rss/creators/index.xml"},
         {"name": "Social Media Today (EN)", "url": "https://www.socialmediatoday.com/feeds/news/"}
       ]
+    },
+    {
+      "id": "ia",
+      "name": "IA",
+      "icon": "🤖",
+      "feeds": [
+        {"name": "Actu IA", "url": "https://www.actuia.com/feed/"},
+        {"name": "Blog du Modérateur · IA", "url": "https://www.blogdumoderateur.com/ia/feed/"},
+        {"name": "Google Actus · Intelligence artificielle", "url": "https://news.google.com/rss/search?q=%22intelligence+artificielle%22&hl=fr&gl=FR&ceid=FR:fr"},
+        {"name": "The Verge · AI (EN)", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"}
+      ]
+    },
+    {
+      "id": "risques",
+      "name": "Survivalisme & risques",
+      "icon": "🧭",
+      "feeds": [
+        {"name": "Google Actus · Survivalisme", "url": "https://news.google.com/rss/search?q=survivalisme+OR+%22kit+d%27urgence%22+OR+%22guide+de+survie%22+OR+%22autonomie+alimentaire%22&hl=fr&gl=FR&ceid=FR:fr"},
+        {"name": "Google Actus · Risques majeurs", "url": "https://news.google.com/rss/search?q=%22risques+majeurs%22+OR+%22gestion+de+crise%22+OR+%22s%C3%A9curit%C3%A9+civile%22&hl=fr&gl=FR&ceid=FR:fr"},
+        {"name": "Google Actus · Vigilance Haute-Marne", "url": "https://news.google.com/rss/search?q=vigilance+Haute-Marne&hl=fr&gl=FR&ceid=FR:fr"}
+      ]
+    },
+    {
+      "id": "stopmotion",
+      "name": "Stop motion",
+      "icon": "🧸",
+      "feeds": [
+        {"name": "Stop Motion Magazine (EN)", "url": "https://www.stopmotionmagazine.com/feed"},
+        {"name": "Cartoon Brew · Stop motion (EN)", "url": "https://www.cartoonbrew.com/stop-motion/feed"},
+        {"name": "Google Actus · Stop motion", "url": "https://news.google.com/rss/search?q=%22stop+motion%22&hl=fr&gl=FR&ceid=FR:fr"}
+      ]
     }
   ]
 }
