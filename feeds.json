@@ -4,6 +4,7 @@
   "categories": [
     {
       "id": "local",
+      "court": "LANGRES",
       "name": "Langres & Haute-Marne",
       "icon": "📍",
       "feeds": [
@@ -16,6 +17,7 @@
     },
     {
       "id": "cinema",
+      "court": "CINÉMA",
       "name": "Cinéma",
       "icon": "🎬",
       "feeds": [
@@ -28,6 +30,7 @@
     },
     {
       "id": "creation",
+      "court": "CRÉATION",
       "name": "YouTube & création de contenu",
       "icon": "▶️",
       "feeds": [
@@ -41,6 +44,7 @@
     },
     {
       "id": "ia",
+      "court": "IA",
       "name": "IA",
       "icon": "🤖",
       "feeds": [
@@ -52,6 +56,7 @@
     },
     {
       "id": "risques",
+      "court": "RISQUES",
       "name": "Survivalisme & risques",
       "icon": "🧭",
       "feeds": [
@@ -62,6 +67,7 @@
     },
     {
       "id": "stopmotion",
+      "court": "STOP MOTION",
       "name": "Stop motion",
       "max_age_days": 30,
       "icon": "🧸",
