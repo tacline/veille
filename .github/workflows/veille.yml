@@ -11,6 +11,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: pages
@@ -26,6 +27,10 @@ jobs:
           python-version: "3.12"
       - name: Récupérer les flux et générer la page
         run: python veille.py
+      - name: Maintien en vie (évite la mise en pause après 60 jours)
+        run: gh workflow enable veille.yml -R "$GITHUB_REPOSITORY" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Préparer le site
         run: |
           mkdir -p _site
