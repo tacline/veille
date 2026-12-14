@@ -96,13 +96,14 @@ def main():
     out, errors = {c["id"]: [] for c in cfg["categories"]}, []
     seen = set()
     for cat, feed, items, err in results:
+        cat_cutoff = datetime.now(timezone.utc) - timedelta(days=cat.get("max_age_days", cfg.get("max_age_days", 7)))
         if err:
             errors.append(f'{feed["name"]} — {err}')
             print(f'  ✗ {feed["name"]}: {err}')
             continue
         kept = 0
-        for it in sorted(items, key=lambda i: i["date"] or cutoff, reverse=True):
-            if not it["title"] or not it["link"] or (it["date"] and it["date"] < cutoff):
+        for it in sorted(items, key=lambda i: i["date"] or cat_cutoff, reverse=True):
+            if not it["title"] or not it["link"] or (it["date"] and it["date"] < cat_cutoff):
                 continue
             key = re.sub(r"\W+", "", it["title"].lower())[:80]
             if key in seen or kept >= per_feed:

@@ -63,6 +63,7 @@
     {
       "id": "stopmotion",
       "name": "Stop motion",
+      "max_age_days": 30,
       "icon": "🧸",
       "feeds": [
         {"name": "Stop Motion Magazine (EN)", "url": "https://www.stopmotionmagazine.com/feed"},
